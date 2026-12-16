@@ -5,7 +5,7 @@ var addressPoints = [
     -2.97019
   ],
   [
-    "Massive Protoclusters at 1.3 mm: Initial Results from the ALMA EGO-10 Survey<br />UK Galactic Star Formation, Armagh Observatory and Planetarium; Armagh, UK",
+    "UK Galactic Star Formation 2024<br />Armagh Observatory and Planetarium; Armagh, UK",
     54.3481977,
     -6.6540432
   ],
@@ -15,7 +15,7 @@ var addressPoints = [
     -122.272863
   ],
   [
-    "ALMA EGO-10: A 1.3 mm Imaging Survey of Massive Protoclusters<br />University of Vienna; Vienna, Austria",
+    "Stellar Origins 2025<br />University of Vienna; Vienna, Austria",
     48.2083537,
     16.3725042
   ]
